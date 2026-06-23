@@ -37,7 +37,7 @@ A comprehensive payment disbursement system built with Rust, Axum, and PostgreSQ
 
 1. **Start the database**:
    ```bash
-   cd /Users/user/projects/fintech-app
+   cd Rust_Fin_Tech_Backend
    docker-compose up -d
    ```
 
